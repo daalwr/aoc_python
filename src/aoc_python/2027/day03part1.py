@@ -1,6 +1,6 @@
-from file_ops import load_lines
+from aoc_python.common.file_ops import load_lines, load_chars
 
-data = load_lines("day03.txt")
+data = load_lines(2027, "day03")
 
 rows = len(data)
 cols = len(data[0])

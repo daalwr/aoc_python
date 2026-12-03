@@ -1,7 +1,7 @@
-from file_ops import load_lines
+from aoc_python.common.file_ops import load_lines, load_chars
 from functools import reduce
 
-data = load_lines("day01.txt")
+data = load_lines(2027, "day01")
 
 boxCounts = {}
 

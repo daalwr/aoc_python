@@ -1,16 +1,16 @@
 [project]
-name = "2027"
+name = "aoc_python"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Daniel Wright", email = "daniel.wr@miro.com" }
+    { name = "Daniel Wright", email = "12830074+daalwr@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
 dependencies = []
 
 [project.scripts]
-2027 = "2027:main"
+aoc_python = "aoc_python:main"
 
 [build-system]
 requires = ["uv_build>=0.13.3,<0.14.0"]
