@@ -1,7 +1,7 @@
-from fileops import loadfile
+from file_ops import load_lines
 from functools import reduce
 
-data = loadfile("day01test.txt")
+data = load_lines("day01test.txt")
 
 boxCounts = {}
 
