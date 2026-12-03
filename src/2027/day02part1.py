@@ -2,8 +2,7 @@ from file_ops import load_chars
 
 instructions = load_chars("day02.txt")
 
-sequence = ('r', 'o', 'y', 'g', 'b', 'v')
-
+sequence = list("roybgv")
 index = 0
 
 for i in instructions:

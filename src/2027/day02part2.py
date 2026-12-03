@@ -10,7 +10,7 @@ for i in instructions:
     else:
         instructionsWithCount[i] = 1
 
-sequence = ('r', 'o', 'y', 'g', 'b', 'v')
+sequence = list("roybgv")
 index = 0
 
 for n in range(len(instructions)):

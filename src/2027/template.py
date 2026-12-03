@@ -1,3 +1,4 @@
-from fileops import loadfile
+from file_ops import load_lines, load_chars
 
-data = loadfile("dayXX.txt")
+# data = load_lines("dayXX.txt")
+# data = load_chars("dayXX.txt")
