@@ -7,7 +7,11 @@ authors = [
     { name = "Daniel Wright", email = "12830074+daalwr@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "sympy>=1.14.0",
+]
 
 [project.scripts]
 aoc_python = "aoc_python:main"
